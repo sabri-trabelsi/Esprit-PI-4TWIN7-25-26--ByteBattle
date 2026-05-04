@@ -1,0 +1,31 @@
+# Pytest
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Python
+*.egg-info/
+*.egg
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (can be large)
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Data
+*.parquet
+*.csv
+raw_events.jsonl
